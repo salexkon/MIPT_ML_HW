@@ -1,0 +1,18 @@
+name: m02_simple_cnn_bs_aug
+description: "4 блока = 8 сверточных слоев, аугментация basic, 20 эпох, lr, dropout и label_smoothing по умолчанию"
+seed: 42
+data:
+  root: data                 # переопределяется аргументом --data
+  val_fraction: 0.15         # стратифицированное разбиение внутри каждого класса, фиксируется seed
+  img_size: 128
+  num_workers: 4
+model:
+  arch: small_cnn
+train:
+  epochs: 20
+  batch_size: 32
+  optimizer: adamw
+  dropout: 0.3
+  lr: 0.001
+  label_smoothing: 0.1
+  augment: basic             # none | basic | strong
