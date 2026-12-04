@@ -1,0 +1,8 @@
+{
+  "name": "m03_simple_cnn_st_aug",
+  "n_val": 3141,
+  "micro_f1": 0.927093282394142,
+  "macro_f1": 0.6940213470611136,
+  "accuracy": 0.927093282394142,
+  "balanced_accuracy": 0.6702866397060139
+}

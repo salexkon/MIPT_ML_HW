@@ -1,0 +1,9 @@
+{
+ "name": "m08_simple_cnn_lbs0",
+ "best_val_micro_f1": 0.9379178605539638,
+ "best_epoch": 20,
+ "final_val_micro_f1": 0.9379178605539638,
+ "train_time_s": 1314.1530088360014,
+ "n_train": 17792,
+ "n_val": 3141
+}

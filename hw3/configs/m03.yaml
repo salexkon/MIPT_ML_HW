@@ -8,11 +8,11 @@ data:
   num_workers: 4
 model:
   arch: small_cnn
+  dropout: 0.3
 train:
   epochs: 20
   batch_size: 32
   optimizer: adamw
-  dropout: 0.3
   lr: 0.001
   label_smoothing: 0.1
   augment: strong             # none | basic | strong

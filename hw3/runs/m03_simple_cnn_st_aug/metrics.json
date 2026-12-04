@@ -1,0 +1,9 @@
+{
+ "name": "m03_simple_cnn_st_aug",
+ "best_val_micro_f1": 0.927093282394142,
+ "best_epoch": 17,
+ "final_val_micro_f1": 0.9159503342884432,
+ "train_time_s": 1320.8807916149963,
+ "n_train": 17792,
+ "n_val": 3141
+}

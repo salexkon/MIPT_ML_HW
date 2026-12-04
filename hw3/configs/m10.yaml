@@ -1,0 +1,18 @@
+name: m10_simple_cnn_SGD
+description: "4 блока = 8 сверточных слоев, без аугментаций, 20 эпох, lr, dropout и label_smoothing по умолчанию, SGD оптимизатор"
+seed: 42
+data:
+  root: data
+  val_fraction: 0.15
+  img_size: 128
+  num_workers: 4
+model:
+  arch: small_cnn
+  dropout: 0.3
+train:
+  epochs: 20
+  batch_size: 32
+  optimizer: sgd
+  lr: 0.001
+  label_smoothing: 0.1
+  augment: none             # none | basic | strong

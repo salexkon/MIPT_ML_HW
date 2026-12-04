@@ -1,0 +1,19 @@
+name: m07_simple_cnn_dr_06
+description: 4 блока = 8 сверточных слоев, без аугментаций, 20 эпох, dropout=0.6 и
+  lr,label_smoothing по умолчанию
+seed: 42
+data:
+  root: data
+  val_fraction: 0.15
+  img_size: 128
+  num_workers: 4
+model:
+  arch: small_cnn
+  dropout: 0.6
+train:
+  epochs: 20
+  batch_size: 32
+  optimizer: adamw
+  lr: 0.001
+  label_smoothing: 0.1
+  augment: none

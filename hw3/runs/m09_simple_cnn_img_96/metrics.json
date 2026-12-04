@@ -1,0 +1,9 @@
+{
+ "name": "m09_simple_cnn_img_96",
+ "best_val_micro_f1": 0.9535179879019421,
+ "best_epoch": 20,
+ "final_val_micro_f1": 0.9535179879019421,
+ "train_time_s": 653.7988996249915,
+ "n_train": 17792,
+ "n_val": 3141
+}

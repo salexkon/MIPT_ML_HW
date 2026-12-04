@@ -5,7 +5,7 @@
     <root>/test/testset/*.jpg
     <root>/sample_submission.csv
 
-Запуск: python -m src.data --root data[--config configs/config.yaml
+Запуск: python -m src.data --root data --config configs/config.yaml
 """
 from pathlib import Path
 
@@ -17,10 +17,6 @@ import torch
 from torch.utils.data import DataLoader
 import argparse
 import pandas as pd
-
-# IMAGENET_MEAN = (0.485, 0.456, 0.406)
-# IMAGENET_STD = (0.229, 0.224, 0.225)
-
 
 def load_config(path):
     """Читает YAML-конфигурацию запуска."""

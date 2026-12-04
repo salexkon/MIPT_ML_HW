@@ -1,0 +1,9 @@
+{
+ "name": "m07_simple_cnn_dr_06",
+ "best_val_micro_f1": 0.9503342884431709,
+ "best_epoch": 18,
+ "final_val_micro_f1": 0.933142311365807,
+ "train_time_s": 1315.108856249979,
+ "n_train": 17792,
+ "n_val": 3141
+}

@@ -1,0 +1,18 @@
+name: m05_simple_cnn_lr_003
+description: "4 блока = 8 сверточных слоев, без аугментаций, 20 эпох, lr = 0,003, dropout и label_smoothing по умолчанию"
+seed: 42
+data:
+  root: data
+  val_fraction: 0.15
+  img_size: 160
+  num_workers: 4
+model:
+  arch: small_cnn
+  dropout: 0.3
+train:
+  epochs: 20
+  batch_size: 32
+  optimizer: adamw
+  lr: 0.003
+  label_smoothing: 0.1
+  augment: none             # none | basic | strong
